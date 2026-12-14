@@ -17,8 +17,8 @@
 package com.android.settings.applications.manageapplications;
 
 import static android.content.pm.PackageManager.INSTALL_ALL_WHITELIST_RESTRICTED_PERMISSIONS;
-import static android.content.pm.PackageManager.INSTALL_FAILED_INVALID_URI;
 import static android.content.pm.PackageManager.INSTALL_REASON_USER;
+import static android.content.pm.PackageManager.INSTALL_SUCCEEDED;
 import static android.os.UserManager.USER_TYPE_PROFILE_CLONE;
 
 import android.app.ActivityManagerNative;
@@ -50,7 +50,7 @@ public class CloneBackend {
     private static final int ERROR_CLONING_PACKAGE = 3;
     private static CloneBackend sInstance;
     private Context mContext;
-    private int mCloneUserId;
+    private volatile int mCloneUserId;
 
     private CloneBackend(Context context) {
         mContext = context;
@@ -75,6 +75,10 @@ public class CloneBackend {
      * dialog to the user and handles actual uninstall.
      */
     void uninstallClonedApp(String packageName, boolean allUsers, FragmentActivity activity) {
+        mCloneUserId = Utils.getCloneUserId(mContext);
+        if (mCloneUserId == -1) {
+            return;
+        }
         // Create new intent to launch Uninstaller activity.
         Uri packageUri = Uri.parse("package:" + packageName);
         Intent uninstallIntent = new Intent(Intent.ACTION_UNINSTALL_PACKAGE, packageUri);
@@ -91,10 +95,12 @@ public class CloneBackend {
      * @param packageName
      * @return error/success code
      */
-    public int installCloneApp(String packageName) {
+    public synchronized int installCloneApp(String packageName) {
         String userName = "cloneUser";
         UserHandle cloneUserHandle = null;
         boolean newlyCreated = false;
+
+        mCloneUserId = Utils.getCloneUserId(mContext);
 
         // Create clone user if not already exists.
         if (mCloneUserId == -1) {
@@ -148,12 +154,15 @@ public class CloneBackend {
                 return ERROR_CLONING_PACKAGE;
             }
 
-            if (res == INSTALL_FAILED_INVALID_URI) {
+            if (res != INSTALL_SUCCEEDED) {
                 if (ManageApplications.DEBUG) {
-                    Log.e(TAG, "Package " + packageName + " doesn't exist.");
+                    Log.e(TAG, "Error installing package " + packageName + " in clone user: "
+                            + res);
                 }
                 return ERROR_CLONING_PACKAGE;
             }
+        } else {
+            return ERROR_CREATING_CLONE_USER;
         }
 
         if (ManageApplications.DEBUG) {
@@ -163,6 +172,7 @@ public class CloneBackend {
     }
 
     public int getCloneUserId() {
+        mCloneUserId = Utils.getCloneUserId(mContext);
         return mCloneUserId;
     }
 

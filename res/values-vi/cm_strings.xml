@@ -105,4 +105,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Công suất tối đa</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="gms_enabled_title">Dịch vụ Google</string>
+    <string name="wellbeing_title">Sức khỏe kỹ thuật số</string>
 </resources>

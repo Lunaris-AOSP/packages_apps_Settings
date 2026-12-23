@@ -5997,4 +5997,16 @@
     <string name="safety_center_account_security_search_terms" msgid="3950829613581775913"></string>
     <string name="safety_center_device_finder_search_terms" msgid="452013643838126923"></string>
     <string name="safety_center_system_component_update_search_terms" msgid="3110390275537109543"></string>
+    <string name="battery_saver_seekbar_title"><xliff:g id="percent">%1$s</xliff:g></string>
+    <string name="dark_ui_auto_mode_ambient">Theo ánh sáng môi trường</string>
+    <string name="dark_ui_summary_auto_mode_ambient">Điều chỉnh theo ánh sáng xung quanh khi màn hình đang bật</string>
+    <string name="platform_compat_target_sdk_title">Đã bật cho targetSdkVersion &gt;= <xliff:g id="number" example="29">%d</xliff:g></string>
+    <string name="ringtone1_title">Nhạc chuông điện thoại - SIM 1</string>
+    <string name="ringtone2_title">Nhạc chuông điện thoại - SIM 2</string>
+    <string name="service_client_name"><xliff:g id="client_name">%1$s</xliff:g></string>
+    <string name="service_process_name"><xliff:g id="process">%1$s</xliff:g></string>
+    <string name="status_iccid">ICCID</string>
+    <string name="testing_sim_toolkit">Bộ công cụ SIM</string>
+    <string name="wifi_calling_roaming_mode_summary"><xliff:g id="wfc_roaming_preference" example="Wi-Fi">%1$s</xliff:g></string>
+    <string name="zen_mode_calls_summary_one"><xliff:g id="caller type" example="contacts">%1$s</xliff:g></string>
 </resources>

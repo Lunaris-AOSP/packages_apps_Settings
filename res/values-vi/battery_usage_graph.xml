@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+--><resources>
+    <string name="battery_graph_last_day">24 giờ qua</string>
+    <string name="battery_graph_last_week">7 ngày qua</string>
+    <string name="battery_graph_screen_usage">Sử dụng màn hình</string>
+    <string name="battery_graph_screen_on">Bật màn hình (hoạt động)</string>
+    <string name="battery_graph_screen_off">Tắt màn hình (hoạt động)</string>
+    <string name="battery_graph_since_reset">Đã dùng từ lần đặt lại trước</string>
+    <string name="battery_usage_breakdown_title_since_last_reset">Mức dùng pin từ lần đặt lại trước</string>
+    <string name="battery_graph_charging_hours">Số giờ sạc</string>
+    <string name="battery_graph_hourly_screen_time">Thời gian bật màn hình theo giờ</string>
+    <string name="battery_graph_daily_screen_time">Thời gian bật màn hình theo ngày</string>
+    <string name="battery_graph_legend_on">Bật</string>
+    <string name="battery_graph_legend_off">Tắt</string>
+    <string name="battery_graph_now">Hiện tại</string>
+    <string name="battery_graph_loading">Đang tải lịch sử pin…</string>
+    <string name="battery_graph_empty">Chưa có lịch sử sử dụng pin</string>
+    <string name="battery_graph_unavailable">—</string>
+    <string name="battery_graph_info_description">Về thời gian dùng pin thực tế</string>
+    <string name="battery_graph_level_description">%1$s: %2$s</string>
+    <string name="battery_graph_activity_description">%1$s: bật màn hình %2$s, tắt màn hình hoạt động %3$s</string>
+    <string name="battery_graph_minutes">%1$d phút</string>
+    <string name="battery_graph_hours">%1$d giờ</string>
+    <string name="battery_graph_reset">Đặt lại mức dùng pin</string>
+    <string name="battery_graph_reset_title">Đặt lại mức dùng pin?</string>
+    <string name="battery_graph_reset_message">Thao tác này sẽ xóa biểu đồ 24 giờ qua và thống kê ứng dụng. Biểu đồ 7 ngày qua vẫn được giữ lại. Dữ liệu mới sẽ được ghi lại từ lúc này.</string>
+    <string name="battery_graph_reset_confirm">Đặt lại</string>
+    <string name="battery_graph_resetting">Đang đặt lại mức dùng pin…</string>
+    <string name="battery_graph_reset_success">Đã đặt lại mức dùng pin</string>
+    <string name="battery_graph_reset_failed">Không thể đặt lại mức dùng pin. Vui lòng thử lại.</string>
+    <string name="battery_graph_usage_info_reset">Thời gian dùng pin thực tế từ lần đặt lại trước, gồm cả khi bật màn hình và khi thiết bị hoạt động lúc tắt màn hình. Đặt lại sẽ xóa biểu đồ 24 giờ qua và thống kê ứng dụng, giữ nguyên biểu đồ 7 ngày qua.</string>
+
+    </resources>

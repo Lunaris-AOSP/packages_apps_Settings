@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP
+     SPDX-License-Identifier: Apache-2.0 --><resources>
+    <string name="settings_scroll_bounce_title">Hiệu ứng nảy khi cuộn</string>
+    <string name="settings_scroll_bounce_summary">Cuộn đàn hồi và tinh chỉnh độ nảy lò xo</string>
+    <string name="settings_scroll_bounce_enabled">Dùng cuộn lò xo</string>
+    <string name="settings_scroll_bounce_enabled_summary">Cho phép nội dung nảy nhẹ ở cuối trang</string>
+    <string name="settings_scroll_stiffness_title">Độ cứng lò xo</string>
+    <string name="settings_scroll_stiffness_summary">Giá trị cao hơn giúp quay về vị trí nhanh hơn</string>
+    <string name="settings_scroll_damping_title">Độ giảm chấn</string>
+    <string name="settings_scroll_damping_summary">Giá trị thấp hơn làm hiệu ứng nảy mạnh hơn</string>
+    <string name="settings_scroll_stretch_title">Độ kéo giãn tối đa</string>
+    <string name="settings_scroll_stretch_summary">Khoảng cách tối đa nội dung có thể kéo vượt biên cuộn</string>
+    <string name="settings_scroll_velocity_title">Độ nhạy khi vuốt nhanh</string>
+    <string name="settings_scroll_velocity_summary">Độ nảy khi vuốt mạnh tới cuối danh sách</string>
+    <string name="settings_scroll_bounce_footer">Áp dụng trong toàn bộ Cài đặt, kể cả trang chính Compose. Thay đổi có hiệu lực ở lần cuộn tiếp theo.</string>
+</resources>

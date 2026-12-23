@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2024-2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Low Battery Dialogs -->
+    <string name="low_battery_dialogs_title">Hộp thoại pin yếu</string>
+    <string name="low_battery_dialogs_summary">Hiển thị cảnh báo pin yếu và hộp thoại tắt nguồn</string>
+    <string name="battery_saver_refresh_rate_title">Giảm tần số quét</string>
+    <string name="battery_saver_refresh_rate_summary">Sử dụng tần số quét 60 Hz để tiết kiệm pin khi bật chế độ Tiết kiệm pin</string>
+    <string name="battery_saver_refresh_rate_disabled_summary">Đang bật tần số quét cực cao</string>
+    <!-- HBM -->
+    <string name="auto_hbm_enabled_title">Tự động bật chế độ HBM</string>
+    <string name="auto_hbm_enabled_summary">Tự động bật chế độ độ sáng cao dưới ánh nắng mạnh. Tính năng này sẽ tiêu thụ nhiều pin hơn</string>
+    <string name="auto_hbm_lux_on_title">Ngưỡng bật HBM</string>
+    <string name="auto_hbm_lux_on_summary">Cường độ ánh sáng môi trường để bật chế độ độ sáng cao</string>
+    <string name="auto_hbm_lux_off_title">Ngưỡng tắt HBM</string>
+    <string name="auto_hbm_lux_off_summary">Cường độ ánh sáng môi trường thấp hơn mức này sẽ tắt chế độ độ sáng cao</string>
+    <string name="show_back_gesture_background_title">Hiển thị nền cho thao tác vuốt quay lại</string>
+    <string name="show_back_gesture_background_summary">Hiển thị nền khi thực hiện thao tác vuốt quay lại</string>
+    <!-- Battery Saver -->
+    <string name="adaptive_battery_switch_title">Sử dụng Pin thích ứng</string>
+    <string name="basic_battery_saver_title">Tiết kiệm pin tiêu chuẩn</string>
+    <string name="basic_battery_saver_summary">Giảm hiệu ứng hình ảnh và hoạt động nền. Tự động bật giao diện tối nếu chưa được bật</string>
+    <string name="battery_saver_reminder_category">Lời nhắc</string>
+    <string name="battery_saver_reminder_switch_title">Nhắc nhở tiết kiệm pin</string>
+    <string name="battery_saver_reminder_switch_summary">Nhận lời nhắc khi pin yếu</string>
+    <string name="battery_saver_schedule_category">Lịch bật</string>
+    <string name="battery_saver_schedule_switch_title">Bật theo mức pin</string>
+    <string name="battery_saver_schedule_switch_summary">Tự động bật chế độ Tiết kiệm pin khi pin giảm xuống mức bạn đã đặt</string>
+    <string name="battery_schedule_title">Lịch bật và lời nhắc</string>
+    <string name="battery_schedule_summary">Quản lý thời điểm bật chế độ Tiết kiệm pin</string>
+    <string name="extreme_battery_saver_title">Tiết kiệm pin tối đa</string>
+    <string name="extreme_battery_saver_summary">Áp dụng tất cả thay đổi ở trên. Đồng thời tạm dừng các ứng dụng không thiết yếu và thông báo của chúng</string>
+    <string name="smart_battery_a11y_expand_label">Mở rộng, Pin thích ứng</string>
+    <string name="smart_battery_a11y_collapse_label">Thu gọn, Pin thích ứng</string>
+    <string name="smart_battery_title">Pin thích ứng</string>
+    <string name="unified_battery_saver_page_intro">Tiết kiệm năng lượng để kéo dài thời gian sử dụng pin giữa các lần sạc</string>
+    <!-- Ambient wake toggles -->
+    <string name="doze_gesture_ambient_title">Hiển thị Ambient Display</string>
+    <string name="doze_gesture_ambient_summary">Hiển thị Ambient Display thay vì đánh thức hoàn toàn màn hình</string>
+    <string name="doze_pick_up_gesture_ambient_fp_only_title">Chỉ biểu tượng vân tay</string>
+    <string name="doze_pick_up_gesture_ambient_fp_only_summary">Chỉ hiển thị biểu tượng vân tay khi bạn nhấc điện thoại</string>
+    <string name="gesture_wake_ambient">Hiển thị Ambient Display</string>
+    <string name="gesture_wake">Đánh thức hoàn toàn</string>
+    <!-- Lock screen display timeout -->
+    <string name="lockscreen_display_timeout_title">Thời gian chờ màn hình khóa</string>
+    <string name="lockscreen_display_timeout_10s">10 giây (mặc định)</string>
+    <string name="lockscreen_display_timeout_15s">15 giây</string>
+    <string name="lockscreen_display_timeout_30s">30 giây</string>
+    <string name="lockscreen_display_timeout_1m">1 phút</string>
+    <string name="lockscreen_display_timeout_2m">2 phút</string>
+    <string name="lockscreen_display_timeout_5m">5 phút</string>
+    <string name="lockscreen_display_timeout_10m">10 phút</string>
+    <string name="lockscreen_display_timeout_30m">30 phút</string>
+    <!-- Wake gestures haptics -->
+    <string name="doze_gesture_vibrate_title">Phản hồi rung</string>
+    <string name="doze_gesture_vibrate_summary">Rung khi thao tác này được thực hiện</string>
+    <!-- Reality Display Engine -->
+    <string name="display_engine_category">Bộ xử lý hiển thị</string>
+    <string name="display_engine_mode_title">Bộ xử lý hình ảnh Reality</string>
+    <string name="x_reality_engine_mode_title">X-Reality engine</string>
+    <string name="vivid_engine_mode_title">Hiển thị sống động</string>
+    <string name="triluminos_engine_mode_title">Hiển thị Triluminos</string>
+    <string name="natural_engine_mode_title">Hiển thị tự nhiên</string>
+    <string name="cinema_engine_mode_title">Hiển thị điện ảnh</string>
+    <string name="reading_engine_mode_title">Màn hình dịu mắt (Chế độ đọc)</string>
+    <string name="display_engine_default">Mặc định</string>
+    <string name="display_engine_mode_footer_text">Lấy cảm hứng từ công nghệ Bravia/X-Reality của Sony, Display Engine cung cấp chế độ Vivid để tăng độ sáng và độ bão hòa màu, chế độ X-Reality để cải thiện độ chi tiết và độ chính xác màu sắc, cùng chế độ Triluminos cho khả năng tái tạo màu sắc chính xác.</string>
+    <!-- Long press navbar to search -->
+    <string name="navbar_long_press_gesture_title">Nhấn giữ để tìm kiếm</string>
+    <string name="navbar_long_press_gesture_summary">Chạm và giữ nút Trang chủ hoặc thanh điều hướng để tìm kiếm nội dung đang hiển thị trên màn hình</string>
+    <!-- Circle to search -->
+    <string name="search_all_entrypoints_enabled_title">Circle to Search</string>
+    <string name="search_all_entrypoints_enabled_summary">Sử dụng CTS thay cho Google Lens khi nhấn giữ thanh điều hướng</string>
+    <!-- Wifi Display settings. The title of a menu item to disable mirroring confimration [CHAR LIMIT=40] -->
+    <string name="mirroring_confirmation_disable_menu_item">Tắt xác nhận phản chiếu màn hình</string>
+    <!-- Per-app volume -->
+    <string name="app_volume">Âm lượng ứng dụng</string>
+    <string name="app_volume_title">Điều chỉnh âm lượng theo ứng dụng</string>
+    <string name="app_volume_summary">Hiển thị nút điều chỉnh âm lượng từng ứng dụng trong hộp thoại âm lượng</string>
+    <!-- Volume steps -->
+    <string name="volume_steps_title">Các mức âm lượng</string>
+    <string name="volume_steps_summary">Điều chỉnh số mức âm lượng cho từng luồng âm thanh</string>
+    <string name="max_music_volume_title">Nội dung đa phương tiện</string>
+    <string name="max_call_volume_title">Cuộc gọi</string>
+    <string name="max_alarm_volume_title">Báo thức</string>
+    <string name="max_ring_volume_title">Nhạc chuông</string>
+    <string name="max_notification_volume_title">Thông báo</string>
+    <string name="steps_unit">mức</string>
+    <!-- Doze on double tap -->
+    <string name="double_tap_title">Chạm hai lần</string>
+    <string name="doze_double_tap_title">Chạm hai lần để xem điện thoại</string>
+    <string name="doze_double_tap_summary">Đánh thức màn hình thông báo bằng thao tác chạm hai lần</string>
+    <!-- Multi Audio Focus -->
+    <string name="multi_audio_focus_title">Phát âm thanh đồng thời</string>
+    <string name="multi_audio_focus_summary">Cho phép nhiều ứng dụng phát âm thanh cùng lúc</string>
+    <!-- Override Mock Location restriction -->
+    <string name="override_mock_location_title">Bỏ qua hạn chế vị trí giả</string>
+    <string name="override_mock_location_summary">Khi bật, ứng dụng sẽ không thể phát hiện vị trí giả</string>
+    <!-- WiFi Hotspot -->
+    <string name="wifi_hotspot_hidden_ssid_title">Ẩn mạng</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">Tên điểm phát sóng di động sẽ không xuất hiện trong danh sách mạng WLAN khả dụng</string>
+    <string name="wifi_hotspot_client_manager_title">Thiết bị đã kết nối</string>
+    <string name="wifi_hotspot_client_manager_summary">Xem và quản lý các thiết bị đang kết nối với điểm phát sóng</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Liệt kê các thiết bị đang kết nối với điểm phát sóng</string>
+    <string name="wifi_hotspot_client_limit_title">Giới hạn số thiết bị kết nối</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Thiết bị bị chặn</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Thiết bị đã kết nối</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Chặn thiết bị</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Thao tác này sẽ ngắt kết nối "<xliff:g id="device_name">%1$s</xliff:g>" khỏi thiết bị này và thêm thiết bị đó vào danh sách chặn</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Bỏ chặn thiết bị</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">Thiết bị "<xliff:g id="device_name">%1$s</xliff:g>" sẽ có thể kết nối với điểm phát sóng này</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Hiện không có thiết bị nào. Các thiết bị đã kết nối và bị chặn sẽ xuất hiện tại đây khi có</string>
+    <plurals name="wifi_hotspot_client_limit_summary">
+        <item quantity="other">Có thể kết nối tối đa <xliff:g id="device_num">%1$d</xliff:g> thiết bị với điểm phát sóng này</item>
+        <item quantity="one">Có thể kết nối tối đa <xliff:g id="device_num">%1$d</xliff:g> thiết bị với điểm phát sóng này</item>
+    </plurals>
+    <!-- Hide apps - App info screen -->
+    <string name="hide">Ẩn</string>
+    <string name="hidden">Đã ẩn</string>
+    <string name="unhide">Bỏ ẩn</string>
+    <string name="hide_app">Ẩn ứng dụng</string>
+    <string name="unhide_app">Bỏ ẩn ứng dụng</string>
+    <string name="unhide_app_desc">Sau khi bỏ ẩn, ứng dụng này sẽ hiển thị trở lại với Android và các ứng dụng khác</string>
+    <string name="hide_app_desc">Khi ẩn ứng dụng này, Android và các ứng dụng khác sẽ không thể nhìn thấy ứng dụng đó, vì vậy một số tính năng có thể không hoạt động như mong đợi. Dữ liệu của ứng dụng vẫn được giữ lại. Ứng dụng sẽ bị tắt và ẩn khỏi thiết bị</string>
+    <!-- Label for showing hidden apps in list [CHAR LIMIT=40] -->
+    <string name="filter_hidden_apps">Ứng dụng bị ẩn</string>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Xóa nội dung tìm kiếm</string>
+    <string name="language_picker_page">Trang chọn ngôn ngữ</string>
+    <string name="search_region">Tìm khu vực</string>
+    <string name="search_region_page">Trang tìm khu vực</string>
+    <!-- Enforce DNS for VPN -->
+    <string name="vpn_enforce_dns_title">Tắt khi kết nối VPN</string>
+    <string name="vpn_enforce_dns_summary">Tắt DNS riêng khi kết nối với VPN\nSẽ khôi phục sau khi ngắt kết nối</string>
+    <!-- Model and Hardware -->
+    <string name="lunaris_version">Phiên bản Lunaris-AOSP</string>
+    <string name="lunaris_device_title">Thiết bị</string>
+    <string name="lunaris_processor_code_title">Vi xử lý</string>
+    <string name="lunaris_battery_type_title">Pin</string>
+    <string name="lunaris_screen_title">Màn hình</string>
+    <string name="lunaris_device_message">ICorn 10 Pro Max</string>
+    <string name="lunaris_processor_code_message">Chicken Nuggets® 52</string>
+    <string name="lunaris_battery_type_message">15000 mAh</string>
+    <string name="lunaris_screen_message">Cathode Ray Tube 24hz</string>
+    <string name="lunaris_build_type">Loại gói build</string>
+    <!-- Data Usage Cycle -->
+    <string name="billing_cycle_type_title">Chu kỳ sử dụng dữ liệu di động</string>
+    <string name="billing_cycle_type_monthly">Hàng tháng</string>
+    <string name="billing_cycle_type_weekly">Hàng tuần</string>
+    <string name="billing_cycle_type_daily">Hàng ngày</string>
+    <string name="billing_cycle_less_than_one_hour_left">Còn chưa đến 1 giờ</string>
+    <string name="billing_cycle_hours_left">{count, plural,
+        =1      {Còn # giờ}
+        other   {Còn # giờ}
+        }</string>
+    <string name="cycle_type_weekly_title">Ngày đặt lại chu kỳ sử dụng</string>
+    <string name="cycle_type_weekly_sub">Ngày trong tuần:\n1 = Thứ Hai</string>
+    <string name="cycle_type_daily_title">Giờ đặt lại chu kỳ sử dụng</string>
+    <string name="cycle_type_daily_sub">Giờ trong ngày:</string>
+    <!-- Smart 5G -->
+    <string name="smart_5g_title">Smart 5G</string>
+    <string name="smart_5g_summary">Tự động chuyển đổi giữa 5G và 4G để giảm mức tiêu thụ pin</string>
+    <!-- Sleep Mode -->
+    <string name="sleep_mode_title">Chế độ ngủ</string>
+    <string name="sleep_mode_summary_on">Bật / <xliff:g name="auto_mode_summary" example="Never turn off automatically">%1$s</xliff:g></string>
+    <string name="sleep_mode_summary_off">Tắt / <xliff:g name="auto_mode_summary" example="Never turn on automatically">%1$s</xliff:g></string>
+    <string name="sleep_mode_ringer_title">Chế độ chuông</string>
+    <string name="sleep_mode_ringer_off_title">Không thay đổi</string>
+    <string name="sleep_mode_ringer_vibrate_title">Rung</string>
+    <string name="sleep_mode_ringer_dnd_title">Không làm phiền</string>
+    <string name="sleep_mode_ringer_silent_title">Im lặng</string>
+    <string name="sleep_mode_schedule_sunset">Hoàng hôn</string>
+    <string name="sleep_mode_schedule_sunrise">Bình minh</string>
+    <string name="sleep_mode_schedule_mixed_sunset">Bật từ lúc hoàng hôn đến thời gian tùy chỉnh</string>
+    <string name="sleep_mode_schedule_mixed_sunrise">Bật từ thời gian tùy chỉnh đến lúc bình minh</string>
+    <string name="sleep_mode_toggles_title">Công tắc</string>
+    <string name="sleep_mode_wifi_toggle_title">Tắt Wi-Fi</string>
+    <string name="sleep_mode_wifi_toggle_summary">Tắt Wi-Fi khi bật Chế độ ngủ</string>
+    <string name="sleep_mode_bluetooth_toggle_title">Tắt Bluetooth</string>
+    <string name="sleep_mode_bluetooth_toggle_summary">Tắt Bluetooth khi bật Chế độ ngủ</string>
+    <string name="sleep_mode_cellular_toggle_title">Tắt dữ liệu di động</string>
+    <string name="sleep_mode_cellular_toggle_summary">Tắt dữ liệu di động khi bật Chế độ ngủ</string>
+    <string name="sleep_mode_location_toggle_title">Tắt Vị trí</string>
+    <string name="sleep_mode_location_toggle_summary">Tắt Vị trí khi bật Chế độ ngủ</string>
+    <string name="sleep_mode_sensors_toggle_title">Tắt cảm biến</string>
+    <string name="sleep_mode_sensors_toggle_summary">Tắt các cảm biến khi bật Chế độ ngủ</string>
+    <string name="sleep_mode_display_text">Chế độ ngủ cho phép tắt một số dịch vụ để tiết kiệm pin và giữ điện thoại im lặng trong khi bạn ngủ</string>
+    <!-- Display settings screen, activation button action for manual mode. [CHAR LIMIT=40] -->
+    <string name="night_display_activation_on_manual">Bật ngay</string>
+    <!-- Display settings screen, deactivation button action for manual mode. [CHAR LIMIT=40] -->
+    <string name="night_display_activation_off_manual">Tắt ngay</string>
+    <!-- Display settings screen, activation button action for sunset-to-sunrise schedule [CHAR LIMIT=40] -->
+    <string name="night_display_activation_on_twilight">Bật đến lúc bình minh</string>
+    <!-- Display settings screen, deactivation button action for sunset-to-sunrise schedule [CHAR LIMIT=40] -->
+    <string name="night_display_activation_off_twilight">Tắt đến lúc hoàng hôn</string>
+    <!-- Display settings screen, activation button action for custom schedule [CHAR LIMIT=40] -->
+    <string name="night_display_activation_on_custom">Bật đến <xliff:g name="time" example="6 AM">%1$s</xliff:g></string>
+    <!-- Display settings screen, deactivation button action for custom schedule [CHAR LIMIT=40] -->
+    <string name="night_display_activation_off_custom">Tắt đến <xliff:g name="time" example="10 PM">%1$s</xliff:g></string>
+    <string name="double_tap_power_torch_action_title">Đèn pin</string>
+    <string name="gesture_navbar_auto_hide_title">Tự động ẩn gợi ý điều hướng</string>
+    <string name="gesture_navbar_auto_hide_summary">Tự động ẩn gợi ý điều hướng sau một thời gian không hoạt động</string>
+    <!-- Per-app configs -->
+    <string name="per_app_config_empty_text">Không có ứng dụng đã cài đặt nào hỗ trợ các cài đặt hiện tại</string>
+    <!-- Per-app refresh rate -->
+    <string name="per_app_refresh_rate_title">Cấu hình tần số quét theo ứng dụng</string>
+    <string name="per_app_refresh_rate_summary">Thiết lập tần số quét riêng cho từng ứng dụng</string>
+    <string name="per_app_refresh_rate_default">Theo hệ thống</string>
+    <!-- Screen refresh rate -->
+    <string name="screen_refresh_rate_title">Tần số quét màn hình</string>
+    <string name="min_refresh_rate_title">Tần số quét tối thiểu</string>
+    <string name="max_refresh_rate_title">Tần số quét tối đa</string>
+    <!-- Extreme refresh rate -->
+    <string name="extreme_refresh_rate_title">Tần số quét cực cao</string>
+    <string name="extreme_refresh_rate_summary">Buộc tất cả ứng dụng sử dụng tần số quét cao nhất</string>
+    <string name="extreme_refresh_rate_warning">Hệ thống sẽ luôn chọn tần số quét cao nhất, bỏ qua lựa chọn của người dùng và tùy chọn ưu tiên của ứng dụng. Các ứng dụng yêu cầu tần số quét cụ thể có thể hoạt động không ổn định</string>
+    <!-- Confirm dialog -->
+    <string name="confirm_before_enable_title">Tiếp tục bật?</string>
+    <!-- Per-app GPU composition -->
+    <string name="use_gpu_for_screen_composition_title">Sử dụng GPU để tổng hợp hình ảnh trên màn hình</string>
+    <string name="use_gpu_for_screen_composition_summary">Chọn các ứng dụng sẽ tắt lớp phủ phần cứng khi đang hoạt động</string>
+    <!-- Expanded Dark theme exceptions -->
+    <string name="dark_theme_per_app_title">Ngoại lệ cho chế độ mở rộng</string>
+    <string name="dark_theme_per_app_summary">Chọn các ứng dụng giữ giao diện riêng thay vì sử dụng giao diện tối mở rộng</string>
+    <!-- App list fragment -->
+    <string name="app_list_search">Tìm kiếm</string>
+    <string name="app_list_search_apps">Tìm ứng dụng</string>
+    <string name="app_list_loading">Đang tải ứng dụng…</string>
+    <!-- Display settings screen, color balance category title [CHAR LIMIT=30] -->
+    <string name="color_mode_advanced_category">Điều khiển nâng cao</string>
+    <!-- Display settings screen, red color balance setting slider [CHAR LIMIT=NONE] -->
+    <string name="color_mode_balance_red">Cường độ màu đỏ</string>
+    <!-- Display settings screen, green color balance setting slider [CHAR LIMIT=NONE] -->
+    <string name="color_mode_balance_green">Cường độ màu xanh lá</string>
+    <!-- Display settings screen, blue color balance setting slider [CHAR LIMIT=NONE] -->
+    <string name="color_mode_balance_blue">Cường độ màu xanh dương</string>
+    <string name="keywords_color_balance">màu sắc, cân bằng màu, hiệu chỉnh màu, đỏ, xanh lá, xanh dương, LiveDisplay</string>
+    <!-- Color temperature -->
+    <string name="color_temperature_title">Nhiệt độ màu</string>
+    <string name="color_temperature_start_label">Ấm</string>
+    <string name="color_temperature_end_label">Lạnh</string>
+    <string name="keywords_color_temperature">màu sắc, nhiệt độ màu, ấm, lạnh, LiveDisplay</string>
+    <string name="color_hue_title">Sắc độ</string>
+    <string name="color_contrast_title">Độ tương phản</string>
+    <string name="color_picture_brightness_title">Độ sáng hình ảnh</string>
+    <!-- Color saturation -->
+    <string name="color_saturation_title">Độ bão hòa</string>
+    <string name="keywords_color_saturation">màu sắc, độ bão hòa, nhiệt độ màu, ấm, lạnh, LiveDisplay</string>
+    <!-- hotspot data limit -->
+    <string name="one_time_data_limit_title">Giới hạn dữ liệu một lần</string>
+    <string name="one_time_data_limit_size">Dung lượng</string>
+    <string name="one_time_data_limit_when_exceeded">Khi vượt giới hạn</string>
+    <string name="one_time_data_limit_turn_off_notify">Tắt và thông báo</string>
+    <string name="one_time_data_limit_notify_only">Chỉ thông báo</string>
+    <!-- PowerInsight -->
+    <string name="power_insight_title">PowerInsight</string>
+    <string name="power_insight_summary">Phân tích pin chuyên sâu và giám sát theo thời gian thực</string>
+    <string name="power_insight_tab_live">Trực tiếp</string>
+    <string name="power_insight_tab_history">Lịch sử</string>
+    <string name="power_insight_tab_apps">Ứng dụng</string>
+    <string name="power_insight_tab_settings">Cài đặt</string>
+    <string name="power_insight_session_details">Chi tiết phiên</string>
+    <string name="power_insight_navigate_up">Quay lại</string>
+    <string name="power_insight_status_service_unavailable">Dịch vụ không khả dụng</string>
+    <string name="power_insight_status_paused">Đã tạm dừng giám sát</string>
+    <string name="power_insight_status_charging">Đang sạc · đang giám sát</string>
+    <string name="power_insight_status_active">Đang giám sát</string>
+    <string name="power_insight_service_unavailable_title">Dịch vụ PowerInsight không khả dụng</string>
+    <string name="power_insight_service_unavailable_body">Dịch vụ hệ thống power_insight chưa chạy nên không thể đọc dữ liệu đo lường. Hệ thống sẽ tự động kết nối lại khi dịch vụ khởi chạy</string>
+    <string name="power_insight_mode_charging">Đang sạc</string>
+    <string name="power_insight_mode_discharging">Đang xả</string>
+    <string name="power_insight_samples_none">không có mẫu dữ liệu</string>
+    <string name="power_insight_samples_count"><xliff:g id="count" example="60">%1$d</xliff:g> mẫu</string>
+    <string name="power_insight_chart_empty_charging">Không có dữ liệu sạc trong khoảng thời gian này</string>
+    <string name="power_insight_chart_empty_discharging">Không có dữ liệu xả pin trong khoảng thời gian này</string>
+    <string name="power_insight_stat_average">Trung bình</string>
+    <string name="power_insight_stat_minimum">Thấp nhất</string>
+    <string name="power_insight_stat_maximum">Cao nhất</string>
+    <string name="power_insight_axis_oldest">cũ nhất</string>
+    <string name="power_insight_axis_now">hiện tại</string>
+    <string name="power_insight_chart_a11y_charging">Biểu đồ dòng điện sạc gồm <xliff:g id="samples" example="60">%1$d</xliff:g> mẫu. Trung bình <xliff:g id="average" example="420">%2$d</xliff:g> mA, thấp nhất <xliff:g id="minimum" example="80">%3$d</xliff:g> mA, cao nhất <xliff:g id="maximum" example="1200">%4$d</xliff:g> mA.</string>
+    <string name="power_insight_chart_a11y_discharging">Biểu đồ dòng điện xả gồm <xliff:g id="samples" example="60">%1$d</xliff:g> mẫu. Trung bình <xliff:g id="average" example="420">%2$d</xliff:g> mA, thấp nhất <xliff:g id="minimum" example="80">%3$d</xliff:g> mA, cao nhất <xliff:g id="maximum" example="1200">%4$d</xliff:g> mA.</string>
+    <string name="power_insight_battery_health">Tình trạng pin</string>
+    <string name="power_insight_cycles"><xliff:g id="count" example="412">%1$d</xliff:g> chu kỳ</string>
+    <string name="power_insight_session">Phiên</string>
+    <string name="power_insight_session_value">Chi tiết</string>
+    <string name="power_insight_session_sub">Sạc và xả</string>
+    <string name="power_insight_active_drain">Mức tiêu thụ khi hoạt động</string>
+    <string name="power_insight_idle_drain">Mức tiêu thụ khi nghỉ</string>
+    <string name="power_insight_screen_on_lower">bật màn hình</string>
+    <string name="power_insight_screen_off_lower">tắt màn hình</string>
+    <string name="power_insight_screen_on">Màn hình bật</string>
+    <string name="power_insight_screen_off">Màn hình tắt</string>
+    <string name="power_insight_deep_sleep">Ngủ sâu</string>
+    <string name="power_insight_held_awake">Được giữ ở trạng thái thức</string>
+    <string name="power_insight_total_time">Tổng thời gian</string>
+    <string name="power_insight_history_empty_title">Chưa có lịch sử</string>
+    <string name="power_insight_history_empty_body">Dữ liệu thống kê theo giờ sẽ xuất hiện sau khi tính năng giám sát hoạt động đủ một giờ</string>
+    <string name="power_insight_drain_by_hour">Mức tiêu thụ pin theo giờ</string>
+    <string name="power_insight_screen_on_duration">Thời gian bật màn hình <xliff:g id="duration" example="42m 10s">%1$s</xliff:g></string>
+    <string name="power_insight_drain_percent">−<xliff:g id="percent" example="4">%1$d</xliff:g>%%</string>
+    <string name="power_insight_peak_percent">cao nhất <xliff:g id="percent" example="9">%1$d</xliff:g>%%</string>
+    <string name="power_insight_hourly_a11y">Mức tiêu thụ pin theo giờ trong <xliff:g id="hours" example="24">%1$d</xliff:g> giờ. Cao nhất <xliff:g id="percent" example="9">%2$d</xliff:g> phần trăm vào lúc <xliff:g id="hour" example="14:00">%3$s</xliff:g>.</string>
+    <string name="power_insight_apps_empty_title">Chưa có dữ liệu sử dụng ứng dụng</string>
+    <string name="power_insight_apps_empty_body">Dữ liệu tiêu thụ pin của từng ứng dụng sẽ được ghi nhận khi thiết bị sử dụng pin sau mỗi lần sạc</string>
+    <string name="power_insight_since_last_charge">Kể từ lần sạc gần nhất</string>
+    <string name="power_insight_apps_summary"><xliff:g id="count" example="18">%1$d</xliff:g> ứng dụng · tổng <xliff:g id="total" example="840.5 mAh">%2$s</xliff:g></string>
+    <string name="power_insight_app_row_detail"><xliff:g id="share" example="12">%1$d</xliff:g>%% · tiền cảnh <xliff:g id="foreground" example="12m 04s">%2$s</xliff:g> · nền <xliff:g id="background" example="3h 20m">%3$s</xliff:g></string>
+    <string name="power_insight_unknown_app">Không xác định</string>
+    <string name="power_insight_session_window"><xliff:g id="start" example="9:14 AM, 3 Sep">%1$s</xliff:g>  →  <xliff:g id="end" example="10:02 AM, 3 Sep">%2$s</xliff:g></string>
+    <string name="power_insight_ongoing">đang diễn ra</string>
+    <string name="power_insight_charged">Đã sạc</string>
+    <string name="power_insight_used">Đã sử dụng</string>
+    <string name="power_insight_charging_rate">Tốc độ sạc</string>
+    <string name="power_insight_discharge_rate">Tốc độ xả pin</string>
+    <string name="power_insight_approx">≈ <xliff:g id="value" example="480 mA">%1$s</xliff:g></string>
+    <string name="power_insight_mah_percent"><xliff:g id="mah" example="120 mAh">%1$s</xliff:g> · <xliff:g id="percent" example="2.4%">%2$s</xliff:g></string>
+    <string name="power_insight_split_estimate_note">Mức tiêu thụ pin khi tắt màn hình được phân bổ giữa trạng thái ngủ sâu và trạng thái thức theo tỷ lệ 1:5. Đây là số liệu ước tính, không phải kết quả đo trực tiếp</string>
+    <string name="power_insight_design_capacity">Dung lượng thiết kế</string>
+    <string name="power_insight_full_charge_capacity">Dung lượng khi sạc đầy</string>
+    <string name="power_insight_reported_status">Trạng thái được báo cáo</string>
+    <string name="power_insight_unknown">Không xác định</string>
+    <string name="power_insight_capacity_health">Tình trạng dung lượng</string>
+    <string name="power_insight_cycle_count">Số chu kỳ sạc</string>
+    <string name="power_insight_cycle_health">Tình trạng chu kỳ</string>
+    <string name="power_insight_health_weighting_note" formatted="false">Được tính theo trọng số: 70% dung lượng + 30% chu kỳ.</string>
+    <string name="power_insight_overall">Tổng thể</string>
+    <string name="power_insight_health_a11y">Tình trạng pin tổng thể <xliff:g id="percent" example="87">%1$d</xliff:g> phần trăm</string>
+    <string name="power_insight_group_general">Chung</string>
+    <string name="power_insight_group_auto_reset">Tự động đặt lại</string>
+    <string name="power_insight_group_alarms">Cảnh báo</string>
+    <string name="power_insight_notif_interval">Chu kỳ cập nhật</string>
+    <string name="power_insight_notif_interval_summary">Mỗi <xliff:g id="seconds" example="10">%1$d</xliff:g> giây</string>
+    <string name="power_insight_notif_toggle">Hiển thị thông báo</string>
+    <string name="power_insight_notif_toggle_summary">Hiển thị dòng điện tiêu thụ và mức pin trên Status bar</string>
+    <string name="power_insight_interval_5s">5 giây</string>
+    <string name="power_insight_interval_10s">10 giây</string>
+    <string name="power_insight_interval_15s">15 giây</string>
+    <string name="power_insight_interval_30s">30 giây</string>
+    <string name="power_insight_interval_60s">60 giây</string>
+    <string name="power_insight_auto_reset_level_title">Đặt lại khi pin đạt mức</string>
+    <string name="power_insight_auto_reset_level_summary">Xóa thống kê khi pin đạt đến mức bên dưới trong lúc sạc</string>
+    <string name="power_insight_auto_reset_level_percent">Mức đặt lại</string>
+    <string name="power_insight_reset_plugged">Đặt lại khi cắm sạc</string>
+    <string name="power_insight_reset_plugged_summary">Bắt đầu phiên mới mỗi khi kết nối bộ sạc</string>
+    <string name="power_insight_reset_reboot">Đặt lại khi khởi động lại</string>
+    <string name="power_insight_reset_reboot_summary">Xóa thống kê khi thiết bị khởi động lại</string>
+    <string name="power_insight_battery_alarm_title">Cảnh báo mức pin</string>
+    <string name="power_insight_battery_alarm_summary">Cảnh báo khi pin đạt đến các mức bên dưới</string>
+    <string name="power_insight_alarm_frequency">Tần suất lặp lại</string>
+    <string name="power_insight_alarm_sound">Âm thanh cảnh báo</string>
+    <string name="power_insight_alarm_vibrate">Rung</string>
+    <string name="power_insight_alarm_vibrate_summary">Rung cùng với âm thanh cảnh báo</string>
+    <string name="power_insight_full_charge_alarm">Cảnh báo sạc đầy</string>
+    <string name="power_insight_full_charge_alarm_summary" formatted="false">Cảnh báo khi pin đạt 100%</string>
+    <string name="power_insight_manual_reset">Đặt lại thống kê</string>
+    <string name="power_insight_manual_reset_summary">Xóa toàn bộ dữ liệu sử dụng, phân bổ mức tiêu thụ và lịch sử</string>
+    <string name="power_insight_alarm_freq_once">Chỉ một lần</string>
+    <string name="power_insight_alarm_freq_1" formatted="false">Mỗi khi thay đổi 1%</string>
+    <string name="power_insight_alarm_freq_5" formatted="false">Mỗi khi thay đổi 5%</string>
+    <string name="power_insight_alarm_freq_10" formatted="false">Mỗi khi thay đổi 10%</string>
+    <string name="power_insight_alarm_freq_5min">Mỗi 5 phút</string>
+    <string name="power_insight_threshold_low">Thấp <xliff:g id="percent" example="20">%1$d</xliff:g>%%</string>
+    <string name="power_insight_threshold_high">Cao <xliff:g id="percent" example="80">%1$d</xliff:g>%%</string>
+    <string name="power_insight_reset_confirm_title">Đặt lại thống kê?</string>
+    <string name="power_insight_reset_confirm_body">Thao tác này sẽ xóa toàn bộ dữ liệu sử dụng pin, mức tiêu thụ theo từng ứng dụng và lịch sử hoạt động đã ghi nhận. Bạn không thể hoàn tác thao tác này</string>
+    <string name="power_insight_reset">Đặt lại</string>
+    <string name="power_insight_cancel">Hủy</string>
+    <string name="power_insight_confirm">Xác nhận</string>
+    <string name="power_insight_close">Đóng</string>
+    <string name="power_insight_none">Không có</string>
+    <string name="power_insight_percent_value"><xliff:g id="percent" example="80">%1$d</xliff:g>%%</string>
+    <string name="power_insight_placeholder_dash">—</string>
+    <string name="power_insight_scrub_time">Lúc <xliff:g id="time" example="14:32:08">%1$s</xliff:g></string>
+    <string name="power_insight_inspecting">đang xem dữ liệu</string>
+    <string name="power_insight_chart_scrub_hint">kéo để xem chi tiết</string>
+    <string name="power_insight_plug_ac">AC</string>
+    <string name="power_insight_plug_usb">USB</string>
+    <string name="power_insight_plug_wireless">Không dây</string>
+    <string name="power_insight_refresh">Làm mới</string>
+    <!-- Reading Mode per-app settings -->
+    <string name="reading_mode_apps_settings_title">Chế độ đọc</string>
+    <string name="reading_mode_enable_title">Chế độ đọc</string>
+    <string name="reading_mode_enable_summary">Bật chế độ thang độ xám trong các ứng dụng được hỗ trợ</string>
+    <string name="reading_mode_apps_settings_summary">Chọn ứng dụng sử dụng chế độ đọc</string>
+    <string name="reading_mode_override_title">Áp dụng cho tất cả ứng dụng</string>
+    <string name="reading_mode_override_summary">Khi bật, chế độ đọc sẽ được áp dụng ở mọi nơi và bỏ qua danh sách ứng dụng bên dưới</string>
+    <string name="reading_mode_apps_title">Ứng dụng</string>
+    <string name="reading_mode_apps_loading">Đang tải ứng dụng…</string>
+    <!-- Backup -->
+    <string name="local_app_backup_restore_title">Sao lưu và khôi phục ứng dụng cục bộ</string>
+    <string name="local_app_backup_restore_summary">Lưu APK và dữ liệu ứng dụng thành các tệp lưu trữ tar thông thường trong bộ nhớ trong</string>
+</resources>

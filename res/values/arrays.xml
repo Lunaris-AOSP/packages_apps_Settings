@@ -1788,6 +1788,18 @@
         <item>2</item>
     </string-array>
 
+    <string-array name="back_gesture_style_entries">
+        <item>@string/back_gesture_style_dotted</item>
+        <item>@string/back_gesture_style_dotted_background</item>
+        <item>@string/back_gesture_style_stock</item>
+    </string-array>
+
+    <string-array name="back_gesture_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
     <string-array name="sleep_mode_ringer_entries">
         <item>@string/sleep_mode_ringer_off_title</item>
         <item>@string/sleep_mode_ringer_vibrate_title</item>

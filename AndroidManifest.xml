@@ -6329,6 +6329,19 @@
                 android:value="org.lunaris.settings.fragments.themes.SmartPixels" />
         </activity>
 
+        <activity android:name=".Settings$MotionCuesActivity"
+            android:label="@string/motion_cues_title"
+            android:taskAffinity="com.android.settings"
+            android:exported="true"
+            android:parentActivityName="Settings">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.MOTION_CUES_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="org.lunaris.settings.fragments.miscellaneous.MotionCuesSettings" />
+        </activity>
+
         <activity android:name="org.lunaris.settings.fragments.themes.DisplayCutoutForceFullscreenActivity"
                 android:label="@string/display_cutout_force_fullscreen_title"
                 android:theme="@style/Theme.SubSettingsBase"

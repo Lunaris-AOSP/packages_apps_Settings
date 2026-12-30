@@ -31,8 +31,10 @@
     <string name="auto_hbm_lux_off_title">HBM Deactivation Threshold</string>
     <string name="auto_hbm_lux_off_summary">Ambient light level below which high brightness mode will turn off</string>
 
-    <string name="show_back_gesture_background_title">Show back gesture background</string>
-    <string name="show_back_gesture_background_summary">Display a background when performing back gestures</string>
+    <string name="back_gesture_style_title">Back gesture style</string>
+    <string name="back_gesture_style_dotted">Dotted</string>
+    <string name="back_gesture_style_dotted_background">Dotted with background</string>
+    <string name="back_gesture_style_stock">Stock AOSP</string>
 
     <!-- Battery Saver -->
     <string name="adaptive_battery_switch_title">Use Adaptive Battery</string>

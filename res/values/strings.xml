@@ -9848,7 +9848,7 @@
     <string name="notification_bundle_title">Notification organizer</string>
     <string name="notification_bundle_summary">Bundle and silence lower priority notifications</string>
     <string name="notification_bundle_main_control_title">Use notification organizer</string>
-    <string name="notification_bundle_description">Choose notification types you want to silence and bundle together to minimize interruptions.\n\nThe organizer uses AI on your device, which may sometimes make mistakes. Your notifications are never sent to Google.</string>
+    <string name="notification_bundle_description">Choose notification types you want to silence and bundle together to minimize interruptions.\n\nNotifications are sorted on your device, which may sometimes make mistakes.</string>
 
     <string name="notification_app_level_bundle_title">Notification organizer</string>
     <string name="notification_app_level_bundle_subtext">Bundle and silence lower priority notifications</string>

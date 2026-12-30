@@ -661,6 +661,8 @@ public class Settings extends SettingsActivity {
 
     public static class SmartPixelsActivity extends SettingsActivity {}
 
+    public static class MotionCuesActivity extends SettingsActivity {}
+
     public static class PrivateDnsSettingsActivity extends SettingsActivity { /* empty */ }
 
     // SleepMode
